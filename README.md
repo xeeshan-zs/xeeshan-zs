@@ -47,10 +47,10 @@
 ```
 
 <!-- RECENT_REPOS:START -->
-- :telescope: Currently grinding on **[The-Eyes](https://github.com/xeeshan-zs/The-Eyes)** - *Forensic 2D FFT Frequency Fingerprint Classifier for AI-Generated vs. Real Images (FastAPI + React + Tailwind)* -> [eyes.zyfiro.org](eyes.zyfiro.org)
+- :telescope: Currently grinding on **[community-service-society-management-system](https://github.com/xeeshan-zs/community-service-society-management-system)** - *SQL Server database project with a Flask front end*
 - :crossed_swords: **Recent Quests & Dungeons:**
+  - :zap: **[The-Eyes](https://github.com/xeeshan-zs/The-Eyes)** - Forensic 2D FFT Frequency Fingerprint Classifier for AI-Generated vs. Real Images (FastAPI + React + Tailwind)
   - :zap: **[hactoberfest](https://github.com/xeeshan-zs/hactoberfest)**
-  - :zap: **[portfolio](https://github.com/xeeshan-zs/portfolio)** - My Portfolio
 <!-- RECENT_REPOS:END -->
 - :seedling: Exploring the **entire CS stack** from frontend to backend to mobile
 - :speech_balloon: Ask me about **Flutter, React, Next.js, Node.js, Python, .NET**

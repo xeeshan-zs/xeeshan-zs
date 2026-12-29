@@ -47,10 +47,10 @@
 ```
 
 <!-- RECENT_REPOS:START -->
-- :telescope: Currently grinding on **[zyfiro](https://github.com/xeeshan-zs/zyfiro)** -> [https://zyfiro.org](https://zyfiro.org)
+- :telescope: Currently grinding on **[aesthetic-style-classifier](https://github.com/xeeshan-zs/aesthetic-style-classifier)** - *CNN (MobileNetV2) classifier for image aesthetic styles with a Streamlit app*
 - :crossed_swords: **Recent Quests & Dungeons:**
+  - :zap: **[zyfiro](https://github.com/xeeshan-zs/zyfiro)**
   - :zap: **[portfolio](https://github.com/xeeshan-zs/portfolio)** - My Portfolio
-  - :zap: **[The-Eyes](https://github.com/xeeshan-zs/The-Eyes)** - Forensic 2D FFT Frequency Fingerprint Classifier for AI-Generated vs. Real Images (FastAPI + React + Tailwind)
 <!-- RECENT_REPOS:END -->
 - :seedling: Exploring the **entire CS stack** from frontend to backend to mobile
 - :speech_balloon: Ask me about **Flutter, React, Next.js, Node.js, Python, .NET**

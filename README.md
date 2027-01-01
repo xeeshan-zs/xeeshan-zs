@@ -47,10 +47,10 @@
 ```
 
 <!-- RECENT_REPOS:START -->
-- :telescope: Currently grinding on **[esp32-person-following-car](https://github.com/xeeshan-zs/esp32-person-following-car)** - *RC car that follows a person using an ESP32-CAM, NodeMCU and YOLOv8*
+- :telescope: Currently grinding on **[room-cam](https://github.com/xeeshan-zs/room-cam)** - *ESP32-S3 room security camera with live view, motion recordings and alerts, on Cloudflare's free plan*
 - :crossed_swords: **Recent Quests & Dungeons:**
+  - :zap: **[esp32-person-following-car](https://github.com/xeeshan-zs/esp32-person-following-car)** - RC car that follows a person using an ESP32-CAM, NodeMCU and YOLOv8
   - :zap: **[aesthetic-style-classifier](https://github.com/xeeshan-zs/aesthetic-style-classifier)** - CNN (MobileNetV2) classifier for image aesthetic styles with a Streamlit app
-  - :zap: **[zyfiro](https://github.com/xeeshan-zs/zyfiro)**
 <!-- RECENT_REPOS:END -->
 - :seedling: Exploring the **entire CS stack** from frontend to backend to mobile
 - :speech_balloon: Ask me about **Flutter, React, Next.js, Node.js, Python, .NET**
